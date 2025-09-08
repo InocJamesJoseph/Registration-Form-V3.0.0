@@ -1,0 +1,79 @@
+.dash-container {
+    padding: 20px;
+}
+
+.dash-title {
+    font-size: 1.5em;
+    margin-bottom: 20px;
+    color: #333;
+    text-align: center; /* centers the title */
+}
+
+/* Flex container for profile and table */
+.content-wrapper {
+    display: flex;
+    justify-content: flex-start; /* align items to the left */
+    align-items: flex-start; /* align top edges */
+    gap: 40px; /* space between profile and table */
+}
+
+/* Profile styling */
+.profile-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* center image and text inside profile block */
+    width: 200px; /* fixed width for profile */
+}
+
+.profile-container img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #009879;
+    margin-bottom: 10px;
+}
+
+.profile-container span {
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #333;
+    text-align: center;
+}
+
+/* Table styling */
+.student-data {
+    flex: 1; /* take remaining space */
+    overflow-x: auto;
+}
+
+.student-data table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.student-data thead th {
+    background-color: #009879;
+    color: #fff;
+    text-align: left;
+    font-weight: bold;
+}
+
+.student-data th,
+.student-data td {
+    padding: 12px 15px;
+}
+
+.student-data tbody tr {
+    border-bottom: 1px solid #dddddd;
+}
+
+.student-data tbody tr:nth-of-type(even) {
+    background-color: #f3f3f3;
+}
+
+.student-data tbody tr.selected {
+    background-color: #d1f0e8;
+}
